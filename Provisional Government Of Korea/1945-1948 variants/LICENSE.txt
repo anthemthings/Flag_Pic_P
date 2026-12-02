@@ -1,0 +1,92 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+=====================================================
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+Attribution is not required, but it is always appreciated. Giving credit helps 
+others discover the original sources and learn more about the artwork. :)
+
+
+WORK DEDICATED TO PUBLIC DOMAIN:
+---------------------------------
+
+----
+
+1. United States Army Military Government in Korea.png
+
+Original source:
+Title: Flag of South Korea (1946–1948).svg
+Author: Great Brightstar
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea_(1946–1948).svg
+
+Modifications by anthemthings:
+
+- Resized and reformatted to 16:9 aspect ratio.
+- Exported at 1920 × 1080 pixels.
+
+----
+
+2. Soviet Civil Administration of Korea.png
+
+Original source:
+Title: Flag of South Korea (1946–1948).svg
+Author: Great Brightstar
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea_(1946–1948).svg
+
+Modifications by anthemthings:
+- Resized and reformatted to 16:9 aspect ratio.
+- Rotated the Taegeuk symbol to create the historical flag variation.
+- Used a separate layer for the rotation.
+- Exported at 1920 × 1080 pixels.
+
+
+SOURCE CLARIFICATION:
+---------------------
+The second design was independently modified using the
+public-domain South Korean flag source identified above.
+
+I did NOT download, modify, or redistribute the file:
+"Flag of the Provisional People's Committee for North Korea.svg"
+from Wikimedia Commons, which is licensed under CC BY-SA 4.0.
+
+The CC BY-SA 4.0 file is not included in the source
+material or derivative chain of these two works.
+
+
+
+
+EDUCATIONAL PURPOSE DISCLAIMER:
+--------------------------------
+This work is created and shared for historical, educational, and
+documentary purposes only.
+ 
+The creator of this file:
+  - Does NOT endorse any political ideology represented by this flag
+  - Created this file purely for historical documentation and education
+ 
+The creator does not claim responsibility for uses of this
+artwork by others, subject to applicable law.
+
+
+NOTES:
+------
+The original source material is identified above and is in the
+public domain.
+
+The creator dedicates all original contributions to this work
+to the public domain under CC0 1.0, to the fullest extent
+permitted by law.
+
+For more information:
+https://creativecommons.org/publicdomain/zero/1.0/
